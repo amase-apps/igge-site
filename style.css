@@ -241,20 +241,32 @@ img { max-width: 100%; height: auto; }
   color: var(--muted);
 }
 
-.store {
+.store-badge {
   display: inline-block;
   margin: 26px 0 0;
-  padding: 12px 18px;
-  border-radius: 980px;
-  background: var(--badge);
-  color: var(--badge-ink);
-  font-weight: 600;
-  font-size: 16px;
-  text-decoration: none;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  line-height: 0;
 }
-
-a.store:hover { opacity: 0.86; }
+.store-badge img { display: block; height: 50px; width: auto; }
+.store-badge .badge-dark { display: none; }
+.store-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  .store-badge .badge-light { display: none; }
+  .store-badge .badge-dark { display: block; }
+}
+:root[data-theme="light"] .store-badge .badge-light { display: block; }
+:root[data-theme="light"] .store-badge .badge-dark { display: none; }
+:root[data-theme="dark"] .store-badge .badge-light { display: none; }
+:root[data-theme="dark"] .store-badge .badge-dark { display: block; }
+a.store-badge:hover { opacity: 0.86; }
+a.store-badge:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 10px;
+}
 
 .showcase { padding: 28px 0 8px; }
 
@@ -627,7 +639,7 @@ body.phone-locked {
 
 .phone-dots button:focus-visible,
 .tabs button:focus-visible,
-.store:focus-visible,
+.store-badge:focus-visible,
 .home-pill:focus-visible,
 .phone-expand:focus-visible,
 .phone-modal-close:focus-visible {
