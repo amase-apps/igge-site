@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide — Igge</title>
+<meta name="description" content="Slik kommer du i gang med Igge og bruker fanene, kjøremodus og widgetene.">
+<link rel="canonical" href="https://igge.amase.se/no/guide/">
+<link rel="alternate" hreflang="sv" href="https://igge.amase.se/guide/">
+<link rel="alternate" hreflang="nb" href="https://igge.amase.se/no/guide/">
+<link rel="alternate" hreflang="x-default" href="https://igge.amase.se/guide/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+<header class="site-nav">
+  <a class="site-brand" href="/no/"><img src="../../images/app-icon.png" width="22" height="22" alt="">Igge</a>
+  <nav class="site-links" aria-label="Sider">
+    <a href="/no/">Start</a>
+    <a href="/no/guide/" aria-current="page">Guide</a>
+    <a href="/no/vilkar/">Vilkår</a>
+    <a href="/no/personvern/">Personvern</a>
+  </nav>
+  <a class="lang-switch" href="/guide/" hreflang="sv" lang="sv" aria-label="På svenska">SV</a>
+</header>
+<div class="hero">
+  <div class="wrap policy">
+<a class="home-pill" href="/no/"><img src="../../images/app-icon.png" width="32" height="32" alt="">Til Igge</a>
+<h1>Guide til Igge</h1>
+<p>Slik bruker du appen. Bildene er fra demomodus, med oppdiktede eksempler fra Oslo. Igge er en tredjepartsapp og er ikke tilknyttet Tesla. Den krever iOS 17.</p>
+<p><a class="store-badge" href="https://apps.apple.com/no/app/igge/id6826694643"><img class="badge-light" src="../../images/app-store-nb-black.svg" width="150" height="50" alt="Last ned fra App Store"><img class="badge-dark" src="../../images/app-store-nb-white.svg" width="150" height="50" alt=""></a></p>
+
+<nav class="guide-jump" aria-label="Innhold">
+<p>Gå til</p>
+<ol class="guide-toc">
+<li><a href="#kom-i-gang">Kom i gang</a></li>
+<li><a href="#hjem">Hjem</a></li>
+<li><a href="#kjorebok">Kjørebok</a></li>
+<li><a href="#batteri">Batteri</a></li>
+<li><a href="#kostnader">Kostnader</a></li>
+<li><a href="#kjoretoy">Kjøretøy</a></li>
+<li><a href="#kjoremodus">Kjøremodus</a></li>
+<li><a href="#widgeter">Widgeter</a></li>
+<li><a href="#innstillinger">Innstillinger</a></li>
+<li><a href="#abonnement">Abonnement</a></li>
+<li><a href="#konto">Logg ut og slett kontoen</a></li>
+<li><a href="#feilsoking">Hvis noe ikke virker</a></li>
+</ol>
+</nav>
+
+<h2 id="kom-i-gang">Kom i gang</h2>
+<p>Igge henter bilens status, turer og lading fra Tesla-kontoen din og lagrer dem hos aMASE AB i EU. Ingenting selges eller deles.</p>
+
+<h3>Last ned</h3>
+<p>Hent Igge i App Store. Appen krever iOS 17 og en iPhone. På velkomstskjermen kan du enten koble til din Tesla eller prøve demomodus.</p>
+
+<h3>Godta vilkårene</h3>
+<p>Bryteren <strong>Jeg godtar vilkårene og personvernerklæringen</strong> må være på før knappen <strong>Fortsett med Tesla</strong> kan trykkes. Lenkene åpner <a href="/no/vilkar/">vilkårene</a> og <a href="/no/personvern/">personvernerklæringen</a>. Demomodus krever ikke at du godtar.</p>
+<p>Er du allerede logget inn og vilkårene er oppdatert, kommer det en egen skjerm, <strong>Vilkår</strong>, før du kan fortsette. Den vises ikke oppå kjøremodus og ikke mens bilen kjører. Åpner appen i kjøremodus, venter spørsmålet til kjøremodus lukkes.</p>
+
+<h3>Logg inn med Tesla</h3>
+<p>Knappen heter <strong>Fortsett med Tesla</strong>. Tesla spør da om Igge får bruke kontoen. Appen ber om disse tillatelsene:</p>
+<ul>
+<li><strong>openid</strong> og <strong>offline_access</strong>, slik at du kan forbli innlogget.</li>
+<li><strong>vehicle_device_data</strong>, slik at status som batteri, lås og lading kan hentes.</li>
+<li><strong>vehicle_location</strong>, slik at bilens posisjon kan vises.</li>
+<li><strong>vehicle_cmds</strong>, slik at kommandoer som lås kan sendes når du ber om det.</li>
+<li><strong>vehicle_charging_cmds</strong>, for ladekommandoer.</li>
+</ul>
+<p>Teslas egen dialog sier det samme med sine ord. Mangler en tillatelse senere, kan du logge ut fra telefonen og logge inn igjen.</p>
+
+<h3>Velg eller legg til bil</h3>
+<p>Første gang heter skjermen <strong>Velg bil</strong>. Senere legger du til en bil under Innstillinger, <strong>Bil og aktivering</strong>, med <strong>Legg til bil</strong>. Har du flere biler, bytter du bil ved å trykke på navnet på Hjem. Et abonnement har en grense for hvor mange biler som kan ligge i Igge. Er grensen nådd, fjerner du en bil før du legger til en ny.</p>
+
+<h3>Virtuell nøkkel</h3>
+<p>Kjøreboken og kommandoene i Kjøretøy krever Igges virtuelle nøkkel. Under <strong>Bil og aktivering</strong> står det om nøkkelen er paret, mangler eller ikke er kontrollert. Mangler den, finnes knappen <strong>Par nøkkelen i Tesla-appen</strong>. Par den én gang. Uten paret nøkkel kan kommandoer ikke sendes, og kjøreboken kan si at nøkkelen mangler.</p>
+
+<h3>Posisjon</h3>
+<p>Igge spør om posisjon <strong>når appen er i bruk</strong>, ikke i bakgrunnen. I kjøremodus brukes telefonens GPS til speedometeret når verdien er fersk og sikker nok. Ellers vises bilens fart. Posisjonen sendes ikke til Tesla. I Naviger, som åpnes fra Hjem, brukes telefonens posisjon bare som reserve når bilen selv ikke har en posisjon.</p>
+
+<h3>Varsler</h3>
+<p>Varsler er av til du slår dem på. De som finnes, er lokale påminnelser: billigste tid å lade, dekkskift, kalibrering av et LFP-batteri og ny programvare. iOS spør om tillatelse første gang en slik påminnelse slås på.</p>
+
+<h3>Demomodus</h3>
+<p><strong>Prøv demomodus</strong> viser oppdiktede biler og oppdiktede tall. Ingen konto kobles til, og ingenting sendes til en ekte bil. En linje øverst sier <strong>Demomodus</strong>. <strong>Avslutt demo</strong> går tilbake til velkomstskjermen og rører ikke en ekte konto.</p>
+
+<h3>Delt bil</h3>
+<p>Hver Igge-konto har sin egen kjørebok. Bruker flere kontoer samme bil, holdes kjørebøkene hver for seg. Den som mottar kjøredataene, kan under <strong>Bil og aktivering</strong> slå på <strong>Del nye turer</strong> og <strong>Del eldre historikk</strong>. Nye turer kopieres da til de andre Igge-kontoene på bilen, fra den dagen kontoen ble lagt til. Eldre historikk deles bare hvis den andre bryteren er på. Er du eier, men kjøredataene går til en annen konto, kan du trykke <strong>Ta over kjøredataene</strong>. Da går nye kjøredata til din konto. Den andre kjøreboken blir liggende.</p>
+
+<h2 id="hjem">Hjem</h2>
+<p>Hjem er en oversikt uten eget periodevalg. Dra nedover for å oppdatere. Bilen vekkes bare når du trykker <strong>Vekk bilen</strong>, og da etter en bekreftelse.</p>
+<figure class="guide-figure">
+<img src="../../images/no/phone/hjem.jpg" width="900" height="1541" alt="Hjem i demomodus: bil i Oslo, lading, lås og siste turer." loading="lazy">
+<figcaption>Hjem i demomodus. Oppdiktet eksempel.</figcaption>
+</figure>
+<p>Øverst ser du bilens navn, modell og om den er tilkoblet, sover eller er frakoblet. Har du flere biler, er navnet en velger. Er verdiene ikke ferske, står det hvor gamle de er.</p>
+<p>Kortene under, i denne rekkefølgen:</p>
+<ul>
+<li><strong>Bilen.</strong> Ladenivå, rekkevidde, lading, lås og klima. Pågår en lading, vokser kortet.</li>
+<li><strong>Kjøring</strong>, bare når bilen kjører. Åpner kjøremodus. Et live-kart kan ligge lenger ned.</li>
+<li><strong>Siste turer.</strong> Viser i dag hvis det finnes turer i dag, ellers i går, ellers sju dager, 30 dager og i år. Trykk for å åpne Kjørebok.</li>
+<li><strong>Batteri.</strong> Kort oversikt og eventuelle påminnelser, for eksempel kaldt batteri eller LFP. Trykk for å åpne Batteri.</li>
+<li><strong>Kostnader.</strong> Samme periodelogikk som turene. Trykk for å åpne Kostnader. Finnes et forslag til hjemmeadresse, kan det ligge rett under.</li>
+<li><strong>Kjøretøy.</strong> Varsler og påminnelser, for eksempel dekkskift hvis det er slått på. Trykk for å åpne Kjøretøy.</li>
+<li><strong>Posisjon</strong>, når bilen står stille og har en posisjon.</li>
+</ul>
+<p>Tannhjulet på Hjem åpner hovedsiden for innstillinger. <strong>Naviger</strong> søker etter mål og kan sende et valgt mål til bilen.</p>
+
+<h2 id="kjorebok">Kjørebok</h2>
+<p>Turene lagres automatisk. Appen viser, redigerer og eksporterer dem. Du er selv ansvarlig for å kontrollere kjøreboken før den brukes overfor Skatteetaten eller en arbeidsgiver.</p>
+<figure class="guide-figure">
+<img src="../../images/no/phone/kjorebok.jpg" width="900" height="1541" alt="Kjørebok i demomodus, med turer i Oslo merket jobb og privat." loading="lazy">
+<figcaption>Kjørebok i demomodus. Oppdiktet eksempel.</figcaption>
+</figure>
+<p>Åpne en tur for å sette <strong>tagg</strong>, <strong>formål</strong>, <strong>besøkt</strong> og <strong>sjåfør</strong>. Én tagg per tur. Hver tagg regnes som jobb eller privat i eksporten. Privat og Jobb kan få nytt navn, men ikke ny type, og de kan ikke slettes. En tagg kan ha forhåndsvalg for sjåfør, formål og besøkt. De fylles bare inn i tomme felt når taggen velges.</p>
+<p>I listen kan du sveipe en tur til høyre eller venstre for å sette taggen du har valgt i innstillingene. Hold inne en tur for å velge blant alle taggene. Da endres bare taggen.</p>
+<figure class="guide-figure">
+<img src="../../images/no/phone/turkart.jpg" width="900" height="1541" alt="Alle turene i demomodus vist på et kart over Oslo." loading="lazy">
+<figcaption>Turene på kartet. Oppdiktet eksempel fra Oslo.</figcaption>
+</figure>
+<p><strong>Automatisk tagg.</strong> En regel kan sette tagg på turer som starter eller slutter innenfor 150 meter fra et sted. Den gjelder nye turer. Tidligere turer endres bare hvis du trykker <strong>Bruk</strong>, og da bare hvis de mangler tagg og ikke er låst.</p>
+<p><strong>Korte stopp.</strong> I innstillingene, <strong>Slå sammen stopp kortere enn</strong>, velger du 2, 5, 10 eller 15 minutter. Et stopp som er kortere enn det, blir én tur i stedet for to. Endrer du grensen, regnes ulåste turer fra de siste 30 dagene om. En sammenslått tur kan deles igjen med <strong>Del opp tur</strong>.</p>
+<p><strong>Lås turen</strong> når måneden er ferdig. En låst tur kan ikke endres eller slås sammen.</p>
+<p><strong>Eksport</strong> finnes som CSV, detaljert CSV eller PDF. PDF-en er laget for å signeres. Perioden velges i eksporten. Registreringsnummer og firmaopplysninger, hvis du har fylt dem inn, står øverst. Måneden øverst i listen styrer bare hva som vises, ikke eksportens periode.</p>
+
+<h2 id="batteri">Batteri</h2>
+<p>Fanen viser ladenivå, rekkevidde, pågående lading, batterihelse, forbruk og fantomtap. Appen vekker ikke bilen for å måle. Er verdiene gamle, kan et kort øverst spørre om du vil vekke bilen, slik som på Hjem.</p>
+<figure class="guide-figure">
+<img src="../../images/no/phone/batteri.jpg" width="900" height="1541" alt="Batteri i demomodus: ladenivå, helse og forbruk." loading="lazy">
+<figcaption>Batteri i demomodus. Oppdiktet eksempel.</figcaption>
+</figure>
+<ul>
+<li><strong>Ladenivå</strong> er bilens prosent. <strong>Rekkevidde</strong> er bilens eget tall.</li>
+<li><strong>Batterihelse</strong> er målt kapasitet sammenlignet med bilen som ny, som andel. Den vises først når usikkerheten er liten, innenfor omtrent to prosentpoeng. Den er ikke et offisielt mål fra Tesla og kan variere med temperatur og bilens kalibrering.</li>
+<li><strong>Forbruk</strong> vises over tid, i Wh/km.</li>
+<li><strong>Fantomtap</strong> er energi som forsvinner når bilen står.</li>
+<li>Har bilen et LFP-batteri, kan en påminnelse si at det har gått mer enn omtrent en uke siden 100&nbsp;%. Den vises i kortet og, hvis du har slått den på, som varsel.</li>
+</ul>
+<p>Innstillingene for fanen åpnes med tannhjulet og heter <strong>Batteri</strong>. Der finner du blant annet startperiode, LFP-påminnelse, forbruk og fantomtap.</p>
+
+<h2 id="kostnader">Kostnader</h2>
+<p>Kostnadene er anslag. Hjemmelading regnes ut fra spotprisen i ditt strømprisområde (NO1–NO5) og nettleien og påslagene du har lagt inn. Supercharger følger Teslas ladehistorikk. Appen kan ikke starte eller styre ladingen.</p>
+<figure class="guide-figure">
+<img src="../../images/no/phone/kostnader.jpg" width="900" height="1541" alt="Kostnader i demomodus, regnet ut fra oppdiktede turer i Oslo." loading="lazy">
+<figcaption>Kostnader i demomodus. Oppdiktet eksempel.</figcaption>
+</figure>
+<p>Perioden følger det som finnes: i dag, ellers i går, ellers 7 dager, 30 dager og i år. Du kan også velge periode i fanen.</p>
+<ul>
+<li><strong>Kostnad per km</strong> regnes ut fra kjøringen og strømprisen.</li>
+<li><strong>Ladekostnad</strong> skiller mellom hjemme og Supercharger.</li>
+<li><strong>Sammenlignet med bensin</strong> setter samme strekning opp mot en bensinpris du oppgir.</li>
+<li><strong>Billigst å lade</strong> viser timepris og spotpris for neste døgn, og et tidsrom som er billigere enn å lade nå. Planlagt lading stiller du inn i Tesla-appen eller i bilen.</li>
+<li><strong>Siste hjemmeladinger</strong> lister ladinger hjemme.</li>
+</ul>
+<p>Tannhjulet åpner <strong>Kostnader</strong>: strømprisområde, hjem, nettleie og påslag, sammenligningen med bensin, og om du vil få en påminnelse når det er billig å lade. I Finnmark og Nord-Troms (NO4) regnes strømmen uten merverdiavgift som standard. Hjem brukes også for å se om en lading regnes som hjemmelading.</p>
+
+<h2 id="kjoretoy">Kjøretøy</h2>
+<p>Status for bilen. Styring som hører til kjøringen, ligger i kjøremodus, ikke her. Vekking fungerer som på Hjem og Batteri.</p>
+<figure class="guide-figure">
+<img src="../../images/no/phone/kjoretoy.jpg" width="900" height="1541" alt="Kjøretøy i demomodus: varsler, lås, dekk og kjøretøyinfo." loading="lazy">
+<figcaption>Kjøretøy i demomodus. Oppdiktet eksempel.</figcaption>
+</figure>
+<ul>
+<li><strong>Siste varsler</strong> og det som allerede er utbedret.</li>
+<li><strong>Lås og luker</strong>, og klima hvis bilen rapporterer det.</li>
+<li><strong>Dekk</strong>, kilometerstand og programvare, med historikk der det finnes grunnlag.</li>
+<li><strong>Kjøretøyinfo</strong> med modell og VIN.</li>
+</ul>
+<p>Kommandoer, for eksempel lås, frunk, bagasjelokk, vinduer, tuting og fartsbegrensning, krever den virtuelle nøkkelen. Lås opp, frunk, bagasjelokk, vinduer, tuting og fartsbegrensning spør alltid før noe sendes. Andre kommandoer spør hvis <strong>Spør før kommandoer sendes</strong> er på, under <strong>Bil og aktivering</strong>.</p>
+
+<h2 id="kjoremodus">Kjøremodus</h2>
+<p>Kjøremodus åpnes i fullskjerm når bilen begynner å kjøre og appen er åpen, hvis <strong>Vis kjøremodus automatisk</strong> er på. Lukker du den, åpnes den igjen først ved neste kjøretur. Du kan også åpne den fra kortet på Hjem.</p>
+<p>Speedometeret er et stort tall og en tynn stolpe. Det bruker telefonens GPS omtrent én gang i sekundet når verdien er fersk og sikker. Ellers vises bilens fart. Under det ser du energien akkurat nå og snittet i Wh/km, og turens tid, strekning og batteri. Finnes et mål, vises gaten og omtrentlig tid, uten kart.</p>
+<p>En fartsgrense kan vises som støtte når den er kjent. Den kan være feil, for eksempel ved veiarbeid eller et nytt skilt. Kjøremodus kan også vise en HUD-modus, slik at farten kan speiles i frontruten. Det er alltid du som sjåfør som følger skilt og trafikkregler. Hold blikket på veien. Still inn det du trenger før du kjører, eller la en passasjer håndtere telefonen. Det samme står i <a href="/no/vilkar/">vilkårene</a>.</p>
+
+<h2 id="widgeter">Widgeter</h2>
+<p>På hjemskjermen: hold inne, velg widgetgalleriet og Igge. Det finnes to widgeter, <strong>Kjørebok</strong> og <strong>Batteri</strong>. Begge finnes i liten, middels og stor størrelse. I <strong>Rediger widget</strong> velger du bil. For kjøreboken velger du også hva som vises, for eksempel siste turer eller en periode. Større størrelser kan vise kjøretid, snitt og energi.</p>
+<p>Mangler det grunnlag, står det at du skal åpne Igge. Finnes ikke bilen i appen akkurat nå, for eksempel fordi du er logget ut, ber widgeten deg velge bil i Rediger widget. Den viser ikke verdiene til en annen bil.</p>
+
+<h2 id="innstillinger">Innstillinger</h2>
+<p>Tannhjulet på Hjem åpner hovedsiden. Tannhjulet i Kjørebok, Batteri, Kostnader eller Kjøretøy åpner fanens side, med en tilbake-knapp til hovedsiden. Overskriftene følger kortene i fanen.</p>
+<ul>
+<li><strong>Bil og aktivering.</strong> Biler på kontoen, legg til og fjern bil, logg ut, slett konto, virtuell nøkkel, aktivering, når appen skal foreslå vekking, og om kommandoer skal bekreftes før de sendes.</li>
+<li><strong>Kjøremodus.</strong> Om fullskjermen skal åpnes automatisk.</li>
+<li><strong>Kjørebok.</strong> Firma, sjåfører, formål, besøkt, korte stopp, tagger, sveip i listen og registreringsnummer.</li>
+<li><strong>Batteri.</strong> Startperiode og påminnelser for helse, forbruk og fantomtap.</li>
+<li><strong>Kostnader.</strong> Strømpris og strømprisområde, nettleie, hjem, bensin og påminnelse om billig lading.</li>
+<li><strong>Kjøretøy.</strong> Det som hører til dekk, kilometerstand og programvare.</li>
+<li><strong>Diagnostikk</strong> under Avansert, for feilsøking og kundestøtte.</li>
+</ul>
+
+<h2 id="abonnement">Abonnement</h2>
+<p>Et nytt abonnement kan starte med 14 dager uten kostnad. Deretter gjelder nivået du har valgt: 1 bil, 2 biler eller 3–5 biler, per måned eller per år.</p>
+<p>Prisen i norske kroner som vises i appen når du kjøper, er den som gjelder. Betaling, fornyelse, oppsigelse og refusjon håndteres av Apple. Abonnementet fornyes til du sier det opp hos Apple, senest ett døgn før perioden er slutt. I appen finner du <strong>Gjenopprett kjøp</strong> og <strong>Administrer abonnement</strong>.</p>
+<p>Når abonnementet er avsluttet, kan du lese historikken og eksportere kjøreboken i 30 dager. Ny kjøring lagres ikke, og bilen hentes ikke fra Tesla. Etter de 30 dagene slettes opplysningene. Mer står i <a href="/no/vilkar/">vilkårene</a> og <a href="/no/personvern/">personvernerklæringen</a>.</p>
+
+<h2 id="konto">Logg ut og slett kontoen</h2>
+<p>Alt dette ligger under <strong>Bil og aktivering</strong>.</p>
+<ul>
+<li><strong>Logg ut fra telefonen</strong> logger bare ut denne telefonen. Kontoen og turene blir liggende.</li>
+<li><strong>Fjern bil</strong> fjerner bilen fra Igge. Historikken lagres i 30 dager og slettes deretter.</li>
+<li><strong>Slett konto</strong> sletter Igge-kontoen og opplysningene med en gang. Tesla-kontoen din blir liggende. Ser du fortsatt Igges nøkkel i Tesla-appen, fjerner du den der.</li>
+</ul>
+
+<h2 id="feilsoking">Hvis noe ikke virker</h2>
+<ul>
+<li><strong>Du er logget ut.</strong> Velkomstskjermen vises igjen. Slå på bryteren og fortsett med Tesla. Mangler en tillatelse: logg ut fra telefonen og logg inn igjen.</li>
+<li><strong>Bilen sover.</strong> Hjem, Batteri og Kjøretøy viser siste kjente verdier og kan spørre om du vil vekke bilen. Bilen vekkes bare hvis du trykker <strong>Vekk bilen</strong> og bekrefter. Dra for å oppdatere vekker ikke bilen.</li>
+<li><strong>En tur mangler.</strong> Korte stopp kan ha blitt slått sammen med turen før eller etter. Kontroller grensen under Kjørebok. En tur som Tesla ikke har rapportert, kan ikke lages i ettertid. Kjøreboken krever også at nøkkelen er paret og at bilen er lagt til.</li>
+<li><strong>Kommandoer gjør ingenting.</strong> Nøkkelen under Bil og aktivering skal stå som paret. Noen kommandoer spør alltid før de sendes.</li>
+<li><strong>Widgeten er tom.</strong> Åpne Igge én gang. Velg bil i Rediger widget hvis bilen ikke lenger finnes i appen.</li>
+</ul>
+</div>
+</div>
+<div class="wrap">
+<footer>
+  <p class="copy">© 2026 aMASE AB. Alle rettigheter forbeholdt.</p>
+  <p>aMASE AB, Tygelvägen 8, 746 39 Bålsta, Sverige · <a href="mailto:igge@amase.se">igge@amase.se</a> · <a href="/no/">Igge</a> · <a href="/no/vilkar/">Vilkår</a> · <a href="/no/personvern/">Personvernerklæring</a></p>
+  <p>Igge er en frittstående app fra aMASE AB. Tesla er et varemerke som tilhører Tesla, Inc. Appen er laget for Tesla-biler.</p>
+</footer>
+</div>
+<script>
+(function () {
+  var links = document.querySelectorAll(".guide-toc a");
+  var map = {};
+  links.forEach(function (a) {
+    var id = (a.getAttribute("href") || "").slice(1);
+    if (id) map[id] = a;
+  });
+  if (!("IntersectionObserver" in window)) return;
+  var current = null;
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      var a = map[entry.target.id];
+      if (!a || a === current) return;
+      if (current) current.removeAttribute("aria-current");
+      a.setAttribute("aria-current", "true");
+      current = a;
+    });
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  Object.keys(map).forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) obs.observe(el);
+  });
+})();
+</script>
+</body>
+</html>

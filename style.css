@@ -160,6 +160,21 @@ a { color: var(--accent); }
   background: var(--tab);
 }
 
+.lang-switch {
+  flex: 0 0 auto;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 980px;
+}
+
+.lang-switch:hover { color: var(--ink); }
+
 img { max-width: 100%; height: auto; }
 
 .wrap {
@@ -878,4 +893,12 @@ code {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reel, .copy-slide { scroll-behavior: auto; transition: none; }
+}
+
+@media (max-width: 520px) {
+  .site-nav { gap: 6px; padding: 6px 10px; }
+  .site-brand { gap: 6px; font-size: 15px; }
+  .site-links { gap: 0; }
+  .site-links a { font-size: 13px; padding: 6px 6px; }
+  .lang-switch { font-size: 11px; padding: 5px 6px; }
 }
