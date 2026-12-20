@@ -103,6 +103,26 @@
             <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3"/><path d="M10 2 v2 M10 16 v2 M2 10 h2 M16 10 h2"/></svg><span>Kjøretøyinfo</span></li>
           </ul>
         </article>
+        <article class="copy-slide" data-slide="widgets" data-name="Widgeter" aria-hidden="true">
+          <h2>Widgeter</h2>
+          <p>På hjemskjermen, kort fortalt. Bildene er tatt i demomodus.</p>
+          <ul class="points">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.2"/><rect x="11" y="3" width="6" height="6" rx="1.2"/><rect x="3" y="11" width="14" height="6" rx="1.2"/></svg><span>Liten, middels og stor størrelse</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 6 h12 M4 10 h12 M4 14 h8"/></svg><span>Kjørebok eller batteri</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M5 5 l10 10"/></svg><span>Uten adresser og uten koordinater</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="2" width="10" height="16" rx="2"/><path d="M8 15 h4"/></svg><span>Tatt på simulatorens hjemskjerm</span></li>
+          </ul>
+        </article>
+        <article class="copy-slide" data-slide="korlage" data-name="Kjøremodus" aria-hidden="true">
+          <h2>Kjøremodus</h2>
+          <p>For når du sitter i bilen, uten å lete i menyene.</p>
+          <ul class="points">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 10 L14 7"/><circle cx="10" cy="10" r="1.2" fill="currentColor" stroke="none"/></svg><span>Stort speedometer og en tynn fartsstolpe</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 2 L5 11 h4 l-1 7 7-10 h-4 l1-6z"/></svg><span>Energi akkurat nå og snitt, i Wh/km</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 6 v4 l3 2"/></svg><span>Tid, strekning og batteri for turen</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6"/><circle cx="10" cy="10" r="4.2"/></svg><span>Fartsgrense når den er kjent, og en HUD-modus for frontruten</span></li>
+          </ul>
+        </article>
         </div>
     </div>
     <div class="phone-col">
@@ -119,6 +139,8 @@
                         <div class="pane" data-slide="batteri"><div class="pane-scroll"><picture><source srcset="../images/no/phone/batteri.avif" type="image/avif"><source srcset="../images/no/phone/batteri.webp" type="image/webp"><img src="../images/no/phone/batteri.jpg" width="900" height="1541" alt="Batteri i demomodus: ladenivå, helse og forbruk." loading="lazy"></picture></div></div>
                         <div class="pane" data-slide="kostnader"><div class="pane-scroll"><picture><source srcset="../images/no/phone/kostnader.avif" type="image/avif"><source srcset="../images/no/phone/kostnader.webp" type="image/webp"><img src="../images/no/phone/kostnader.jpg" width="900" height="1541" alt="Kostnader i demomodus, regnet ut fra oppdiktede turer i Oslo." loading="lazy"></picture></div></div>
                         <div class="pane" data-slide="fordon"><div class="pane-scroll"><picture><source srcset="../images/no/phone/kjoretoy.avif" type="image/avif"><source srcset="../images/no/phone/kjoretoy.webp" type="image/webp"><img src="../images/no/phone/kjoretoy.jpg" width="900" height="1541" alt="Kjøretøy i demomodus: varsler, lås, dekk og kjøretøyinfo." loading="lazy"></picture></div></div>
+            <div class="pane" data-slide="widgets"><div class="pane-scroll"><picture><source srcset="../images/no/phone/widgeter.avif" type="image/avif"><source srcset="../images/no/phone/widgeter.webp" type="image/webp"><img src="../images/no/phone/widgeter.jpg" width="900" height="1955" alt="Hjemskjerm med Igges batteriwidget i demomodus." loading="lazy"></picture></div></div>
+            <div class="pane" data-slide="korlage"><div class="pane-scroll"><picture><source srcset="../images/no/phone/kjoremodus.avif" type="image/avif"><source srcset="../images/no/phone/kjoremodus.webp" type="image/webp"><img src="../images/no/phone/kjoremodus.jpg" width="900" height="1955" alt="Kjøremodus i demomodus: speedometer, fartsgrenseskilt og energi i Wh/km." loading="lazy"></picture></div></div>
                                   </div>
           <nav class="phone-tabs" aria-label="Faner i appen">
             <button type="button" data-phone="hem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15 h18"/><path d="M6 15 l2-5 h8 l2 5"/><circle cx="8" cy="15.5" r="1.4"/><circle cx="16" cy="15.5" r="1.4"/></svg><span>Hjem</span></button>
@@ -132,7 +154,7 @@
       </div>
       <div class="phone-dots" id="phone-dots" role="tablist" aria-label="Deler i appen"></div>
       <p class="phone-hint">Prøv appen her: trykk på fanene, dra for å rulle eller sveip til siden for å bytte visning.</p>
-      <div class="tabs" id="tabs" role="tablist" aria-label="Flere deler" hidden></div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Kjøremodus og widgeter"></div>
     </div>
   </div>
 </section>
