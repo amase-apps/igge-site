@@ -902,3 +902,79 @@ code {
   .site-links a { font-size: 13px; padding: 6px 6px; }
   .lang-switch { font-size: 11px; padding: 5px 6px; }
 }
+
+/* Car screen (bil.igge.amase.se) showcase */
+.car-view { padding: 36px 0 12px; }
+
+.car-view h2 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  letter-spacing: -0.03em;
+}
+
+.car-lead {
+  margin: 0 0 20px;
+  max-width: 44em;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.car-shot {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+  display: flex;
+  flex-direction: column;
+}
+
+.car-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+
+.car-shot figcaption {
+  padding: 14px 16px 16px;
+  text-align: left;
+}
+
+.car-shot h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.car-shot p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.car-note {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  text-align: left;
+}
+
+.guide-figure-wide img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+@media (max-width: 860px) {
+  .car-grid { grid-template-columns: 1fr; }
+}

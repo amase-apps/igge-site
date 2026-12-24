@@ -44,6 +44,7 @@
 <li><a href="#kjoretoy">Kjøretøy</a></li>
 <li><a href="#kjoremodus">Kjøremodus</a></li>
 <li><a href="#widgeter">Widgeter</a></li>
+<li><a href="#bilvisning">Bilvisning i bilen</a></li>
 <li><a href="#innstillinger">Innstillinger</a></li>
 <li><a href="#abonnement">Abonnement</a></li>
 <li><a href="#konto">Logg ut og slett kontoen</a></li>
@@ -102,7 +103,7 @@
 <li><strong>Bilen.</strong> Ladenivå, rekkevidde, lading, lås og klima. Pågår en lading, vokser kortet.</li>
 <li><strong>Kjøring</strong>, bare når bilen kjører. Åpner kjøremodus. Et live-kart kan ligge lenger ned.</li>
 <li><strong>Siste turer.</strong> Viser i dag hvis det finnes turer i dag, ellers i går, ellers sju dager, 30 dager og i år. Trykk for å åpne Kjørebok.</li>
-<li><strong>Batteri.</strong> Kort oversikt og eventuelle påminnelser, for eksempel kaldt batteri eller LFP. Trykk for å åpne Batteri.</li>
+<li><strong>Batteri.</strong> Lading og kompakt batterihelse side om side, samt eventuelle påminnelser om kaldt batteri eller LFP. Trykk for å åpne Batteri.</li>
 <li><strong>Kostnader.</strong> Samme periodelogikk som turene. Trykk for å åpne Kostnader. Finnes et forslag til hjemmeadresse, kan det ligge rett under.</li>
 <li><strong>Kjøretøy.</strong> Varsler og påminnelser, for eksempel dekkskift hvis det er slått på. Trykk for å åpne Kjøretøy.</li>
 <li><strong>Posisjon</strong>, når bilen står stille og har en posisjon.</li>
@@ -134,7 +135,9 @@
 </figure>
 <ul>
 <li><strong>Ladenivå</strong> er bilens prosent. <strong>Rekkevidde</strong> er bilens eget tall.</li>
-<li><strong>Batterihelse</strong> er målt kapasitet sammenlignet med bilen som ny, som andel. Den vises først når usikkerheten er liten, innenfor omtrent to prosentpoeng. Den er ikke et offisielt mål fra Tesla og kan variere med temperatur og bilens kalibrering.</li>
+<li><strong>Batterihelse</strong> vises med et grønt hjerte og beregnet kapasitet sammenlignet med bilen som ny. Trykk på kortet for detaljvisningen med utviklingsgraf, kapasitet og rekkevidde.</li>
+<li><strong>Ladevaner</strong> gir en poengsum på skalaen 0–100 (f.eks. <em>Gode ladevaner</em>) sammen med konkrete tips. I detaljvisningen kan du åpne en forklaring på hvordan poengsummen regnes ut.</li>
+<li><strong>Reell rekkevidde</strong> ved 100&nbsp;% og 80&nbsp;% regnes ut fra ditt eget forbruk og bilens aktuelle batterikapasitet, ved siden av Teslas EPA-tall. Når det finnes en modellverdi for bilens nye rekkevidde, fylles den inn automatisk.</li>
 <li><strong>Forbruk</strong> vises over tid, i Wh/km.</li>
 <li><strong>Fantomtap</strong> er energi som forsvinner når bilen står.</li>
 <li>Har bilen et LFP-batteri, kan en påminnelse si at det har gått mer enn omtrent en uke siden 100&nbsp;%. Den vises i kortet og, hvis du har slått den på, som varsel.</li>
@@ -150,7 +153,8 @@
 <p>Perioden følger det som finnes: i dag, ellers i går, ellers 7 dager, 30 dager og i år. Du kan også velge periode i fanen.</p>
 <ul>
 <li><strong>Kostnad per km</strong> regnes ut fra kjøringen og strømprisen.</li>
-<li><strong>Ladekostnad</strong> skiller mellom hjemme og Supercharger.</li>
+<li><strong>Ladet totalt</strong> deles opp i <strong>Herav kjøring ca.</strong> og <strong>Forvarming, parkering m.m.</strong> slik at det er tydelig hvor mye energi som gikk til selve kjøringen sammenlignet med oppvarming og stillstand.</li>
+<li><strong>Ladekostnad</strong> skiller mellom hjemme og Supercharger, og du kan legge inn egne ladepriser og kvitteringer som også synkroniseres med bilvisningen.</li>
 <li><strong>Sammenlignet med bensin</strong> setter samme strekning opp mot en bensinpris du oppgir.</li>
 <li><strong>Billigst å lade</strong> viser timepris og spotpris for neste døgn, og et tidsrom som er billigere enn å lade nå. Planlagt lading stiller du inn i Tesla-appen eller i bilen.</li>
 <li><strong>Siste hjemmeladinger</strong> lister ladinger hjemme.</li>
@@ -188,11 +192,36 @@
 </figure>
 <p>Mangler det grunnlag, står det at du skal åpne Igge. Finnes ikke bilen i appen akkurat nå, for eksempel fordi du er logget ut, ber widgeten deg velge bil i Rediger widget. Den viser ikke verdiene til en annen bil.</p>
 
+
+<h2 id="bilvisning">Bilvisning i bilen</h2>
+<p>Med bilvisningen får du tilgang til kjørebok, batteri og kostnader direkte på Teslas skjerm via bilens innebygde nettleser — uten å logge inn med Tesla-kontoen din i bilen.</p>
+<ol>
+<li>Åpne <strong><a href="https://bil.igge.amase.se/" rel="noopener">bil.igge.amase.se</a></strong> i Teslas nettleser når bilen står parkert.</li>
+<li>Åpne Igge på telefonen, gå til <strong>Innstillinger</strong> → <strong>Bilskjerm</strong> og skann QR-koden på bilens skjerm. Du kan også bruke den 6-sifrede engangskoden som alternativ.</li>
+<li>Bilvisningen kobles til Igge-kontoen din og viser <strong>Kjørebok</strong>, <strong>Batteri &amp; lading</strong> og <strong>Kostnader</strong> med samme strømpriser, ladepriser og kvitteringer som i appen.</li>
+</ol>
+<figure class="guide-figure guide-figure-wide">
+<picture>
+  <source srcset="../../images/no/bilvy/kjorebok.webp" type="image/webp">
+  <img src="../../images/no/bilvy/kjorebok.jpg" width="1440" height="900" alt="Igge bilvisning i Teslas nettleser: Kjørebok med kart i Oslo, turstatistikk og tagger." loading="lazy">
+</picture>
+<figcaption>Bilvisning — Kjørebok med rutekart og rask tagging. Oppdiktet eksempel fra Oslo.</figcaption>
+</figure>
+<figure class="guide-figure guide-figure-wide">
+<picture>
+  <source srcset="../../images/no/bilvy/batteri.webp" type="image/webp">
+  <img src="../../images/no/bilvy/batteri.jpg" width="1440" height="900" alt="Igge bilvisning i Teslas nettleser: Batteri og lading med ladegrense på ladelinjen, batterihelse og reell rekkevidde." loading="lazy">
+</picture>
+<figcaption>Bilvisning — Batteri &amp; lading med ladegrense på linjen, batterihelse og reell rekkevidde. Oppdiktet eksempel.</figcaption>
+</figure>
+<p>Du kan bytte språk mellom norsk og svensk øverst til høyre (<strong>NO · SV</strong>) og logge ut bilskjermen når som helst, enten i bilen eller under <strong>Innstillinger</strong> → <strong>Bilskjerm</strong> i appen. Bruk bilvisningen når bilen står parkert.</p>
+
 <h2 id="innstillinger">Innstillinger</h2>
 <p>Tannhjulet på Hjem åpner hovedsiden. Tannhjulet i Kjørebok, Batteri, Kostnader eller Kjøretøy åpner fanens side, med en tilbake-knapp til hovedsiden. Overskriftene følger kortene i fanen.</p>
 <ul>
 <li><strong>Bil og aktivering.</strong> Biler på kontoen, legg til og fjern bil, logg ut, slett konto, virtuell nøkkel, aktivering, når appen skal foreslå vekking, og om kommandoer skal bekreftes før de sendes.</li>
 <li><strong>Kjøremodus.</strong> Om fullskjermen skal åpnes automatisk.</li>
+<li><strong>Bilskjerm.</strong> Parkoble bilens nettleser med QR-kode eller engangskode og administrer aktive bilskjermer.</li>
 <li><strong>Kjørebok.</strong> Firma, sjåfører, formål, besøkt, korte stopp, tagger, sveip i listen og registreringsnummer.</li>
 <li><strong>Batteri.</strong> Startperiode og påminnelser for helse, forbruk og fantomtap.</li>
 <li><strong>Kostnader.</strong> Strømpris og strømprisområde, nettleie, hjem, bensin og påminnelse om billig lading.</li>

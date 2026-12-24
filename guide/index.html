@@ -43,6 +43,7 @@
 <li><a href="#fordon">Fordon</a></li>
 <li><a href="#korlage">Körläge</a></li>
 <li><a href="#widgets">Widgets</a></li>
+<li><a href="#bilvy">Bilvy i bilen</a></li>
 <li><a href="#installningar">Inställningar</a></li>
 <li><a href="#abonnemang">Abonnemang</a></li>
 <li><a href="#konto">Logga ut och ta bort kontot</a></li>
@@ -51,7 +52,7 @@
 </nav>
 
 <h2 id="kom-igang">Kom igång</h2>
-<p>Igge hämtar bilens status, resor och laddning från ditt Tesla-konto till aMASE AB:s server i EU. Inget säljs eller delas.</p>
+<p>Igge hämtar bilens status, resor och laddning från ditt Tesla-konto. Uppgifterna lagras inom EU och inget säljs eller delas.</p>
 <figure class="guide-figure">
 <img src="../images/guide/valkomst.jpg" width="900" height="1955" alt="Igges startskärm med knappen Fortsätt med Tesla." loading="lazy">
 <figcaption>Startskärmen, med knappen Fortsätt med Tesla.</figcaption>
@@ -94,7 +95,7 @@
 <p>Varje Igge-konto har sin egen körjournal. Använder flera konton samma bil ligger journalerna kvar var för sig. Den som tar emot kördatan kan, under <strong>Bil och aktivering</strong>, slå på <strong>Dela nya resor</strong> och <strong>Dela äldre historik</strong>. Nya resor kopieras då till de andra Igge-kontona på bilen, från den dag kontot lades till. Äldre historik delas bara om den andra brytaren är på. Är du ägare men kördatan går till ett annat konto kan du trycka <strong>Ta över kördatan</strong>. Då går nya kördata till ditt konto. Den andra journalen ligger kvar.</p>
 
 <h2 id="hem">Hem</h2>
-<p>Hem är en överblick utan eget periodval. Dra nedåt för att läsa om från servern. Det väcker inte bilen. Bara knappen <strong>Väck bilen</strong> gör det, och då efter en bekräftelse.</p>
+<p>Hem är en överblick utan eget periodval. Dra nedåt för att uppdatera. Det väcker inte bilen. Bara knappen <strong>Väck bilen</strong> gör det, och då efter en bekräftelse.</p>
 <figure class="guide-figure">
 <img src="../images/phone/hem.jpg" width="900" height="4369" alt="Hem i demoläge: bil, laddning, lås och senaste resor.">
 <figcaption>Hem i demoläge. Påhittat exempel.</figcaption>
@@ -105,7 +106,7 @@
 <li><strong>Bilen.</strong> Laddnivå, räckvidd, laddning, lås och klimat. Pågår en laddning växer kortet.</li>
 <li><strong>Körning</strong>, bara när bilen kör. Öppnar Körläge. En live-karta kan ligga längre ner.</li>
 <li><strong>Senaste resor.</strong> Visar i dag om det finns resor i dag, annars i går, annars sju dagar, 30 dagar och i år. Tryck för att öppna Körjournal.</li>
-<li><strong>Batteri.</strong> Kort överblick och eventuella påminnelser, till exempel kallt batteri eller LFP. Tryck för att öppna Batteri.</li>
+<li><strong>Batteri.</strong> Laddning och kompakt batterihälsa sida vid sida, samt eventuella påminnelser om kallt batteri eller LFP. Tryck för att öppna Batteri.</li>
 <li><strong>Kostnader.</strong> Samma periodlogik som resorna. Tryck för att öppna Kostnader. Finns ett förslag på hemadress kan det ligga direkt under.</li>
 <li><strong>Fordon.</strong> Varningar och påminnelser, till exempel däckbyte om det är påslaget. Tryck för att öppna Fordon.</li>
 <li><strong>Plats</strong>, när bilen står stilla och har en position.</li>
@@ -113,7 +114,7 @@
 <p>Kugghjulet på Hem öppnar inställningarnas huvudsida. <strong>Navigera</strong> söker mål och kan skicka ett valt mål till bilen.</p>
 
 <h2 id="korjournal">Körjournal</h2>
-<p>Servern sparar resorna. Appen visar, redigerar och exporterar dem. Du ansvarar själv för att kontrollera journalen innan den används mot Skatteverket eller en arbetsgivare.</p>
+<p>Resorna sparas automatiskt. Appen visar, redigerar och exporterar dem. Du ansvarar själv för att kontrollera journalen innan den används mot Skatteverket eller en arbetsgivare.</p>
 <figure class="guide-figure">
 <img src="../images/phone/journal.jpg" width="900" height="3371" alt="Körjournal i demoläge, med tjänst, privat och export.">
 <figcaption>Körjournal i demoläge. Påhittat exempel.</figcaption>
@@ -133,7 +134,9 @@
 </figure>
 <ul>
 <li><strong>Laddnivå</strong> är bilens procent. <strong>Räckvidd</strong> är bilens egen siffra.</li>
-<li><strong>Batterihälsa</strong> är uppmätt kapacitet jämfört med bilen som ny, som andel. Den visas först när osäkerheten är liten, inom ungefär två procentenheter. Den är inte ett officiellt mått från Tesla och kan variera med temperatur och bilens kalibrering.</li>
+<li><strong>Batterihälsa</strong> visas med ett grönt hjärta och beräknad kapacitet jämfört med bilen som ny. Tryck på kortet för detaljvyn med utvecklingsgraf, kapacitet och räckvidd.</li>
+<li><strong>Laddvanor</strong> ger en poäng på skalan 0–100 (t.ex. <em>Bra laddvanor</em>) tillsammans med konkreta tips. I detaljvyn kan du fälla ut en förklaring av hur poängen räknas ut.</li>
+<li><strong>Verklig räckvidd</strong> vid 100&nbsp;% och 80&nbsp;% räknas ut från din egen förbrukning och bilens aktuella batterikapacitet, bredvid Teslas EPA-värde. När ett modellvärde finns för bilens nya räckvidd är det automatiskt ifyllt.</li>
 <li><strong>Förbrukning</strong> visas över tid, i Wh/km.</li>
 <li><strong>Fantomförlust</strong> är energi som försvinner när bilen står.</li>
 <li>Har bilen ett LFP-batteri kan en påminnelse säga att det gått mer än ungefär en vecka sedan 100&nbsp;%. Den syns i kortet och, om du slagit på den, som notis.</li>
@@ -149,7 +152,8 @@
 <p>Perioden följer det som finns: i dag, annars i går, annars 7 dagar, 30 dagar och i år. Du kan också välja period i fliken.</p>
 <ul>
 <li><strong>Kostnad per mil</strong> räknas från körningen och elpriset.</li>
-<li><strong>Laddkostnad</strong> skiljer på hemma och Supercharger.</li>
+<li><strong>Laddat totalt</strong> delas upp i <strong>Varav körning ca</strong> och <strong>Förvärmning, parkering m.m.</strong> så att det blir tydligt hur mycket energi som gått till själva körningen jämfört med klimatisering och stillastående.</li>
+<li><strong>Laddkostnad</strong> skiljer på hemma och Supercharger, och du kan lägga in egna laddpriser och kvitton som även synkas med bilvyn.</li>
 <li><strong>Jämfört med bensin</strong> ställer samma sträcka mot ett bensinpris du anger.</li>
 <li><strong>Billigast att ladda</strong> visar timpris och spotpris för kommande dygn, och ett fönster som är billigare än att ladda nu, när avtalet varierar under dygnet. Schemalagd laddning ställer du in i Tesla-appen eller i bilen.</li>
 <li><strong>Senaste hemmaladdningar</strong> listar laddningar hemma.</li>
@@ -165,7 +169,7 @@
 <ul>
 <li><strong>Senaste varningar</strong> och sådant som redan är åtgärdat.</li>
 <li><strong>Lås och luckor</strong>, och klimat om bilen rapporterar det.</li>
-<li><strong>Däck</strong>, mätarställning och programvara, med historik där servern har underlag.</li>
+<li><strong>Däck</strong>, mätarställning och programvara, med historik där underlag finns.</li>
 <li><strong>Fordonsinfo</strong> med modell och VIN.</li>
 </ul>
 <p>Kommandon, till exempel lås, frunk, bagagelucka, fönster, tuta och hastighetsbegränsning, kräver den virtuella nyckeln. Lås upp, frunk, bagagelucka, fönster, tuta och hastighetsbegränsning frågar alltid innan något skickas. Övriga kommandon frågar om <strong>Fråga innan kommandon skickas</strong> är på, under <strong>Bil och aktivering</strong>.</p>
@@ -187,11 +191,36 @@
 </figure>
 <p>Saknas underlag står att du ska öppna Igge. Finns inte bilen i appen just nu, till exempel för att du är utloggad, ber widgeten dig välja bil i Redigera widget. Den visar inte en annan bils värden.</p>
 
+
+<h2 id="bilvy">Bilvy i bilen</h2>
+<p>Med bilvyn får du tillgång till körjournal, batteri och kostnader direkt på Teslans skärm via bilens inbyggda webbläsare — utan att logga in med ditt Tesla-konto i bilen.</p>
+<ol>
+<li>Öppna <strong><a href="https://bil.igge.amase.se/" rel="noopener">bil.igge.amase.se</a></strong> i Teslans webbläsare när bilen står parkerad.</li>
+<li>Öppna Igge på telefonen, gå till <strong>Inställningar</strong> → <strong>Bilskärm</strong> och skanna QR-koden på bilens skärm. Du kan också välja den 6-siffriga engångskoden som alternativ.</li>
+<li>Bilvyn kopplas till ditt Igge-konto och visar <strong>Körjournal</strong>, <strong>Batteri &amp; laddning</strong> och <strong>Kostnader</strong> med samma elpriser, laddpriser och kvitton som i appen.</li>
+</ol>
+<figure class="guide-figure guide-figure-wide">
+<picture>
+  <source srcset="../images/bilvy/korjournal.webp" type="image/webp">
+  <img src="../images/bilvy/korjournal.jpg" width="1440" height="900" alt="Igge bilvy i Teslans webbläsare: Körjournal med karta, resestatistik och taggar." loading="lazy">
+</picture>
+<figcaption>Bilvyn — Körjournal med ruttkarta och snabb taggning. Påhittat exempel.</figcaption>
+</figure>
+<figure class="guide-figure guide-figure-wide">
+<picture>
+  <source srcset="../images/bilvy/batteri.webp" type="image/webp">
+  <img src="../images/bilvy/batteri.jpg" width="1440" height="900" alt="Igge bilvy i Teslans webbläsare: Batteri och laddning med laddgräns på laddlinjen, batterihälsa och verklig räckvidd." loading="lazy">
+</picture>
+<figcaption>Bilvyn — Batteri &amp; laddning med laddgräns på linjen, batterihälsa och verklig räckvidd. Påhittat exempel.</figcaption>
+</figure>
+<p>Du kan byta språk mellan svenska och norska direkt uppe till höger (<strong>SV · NO</strong>) och logga ut bilskärmen när som helst, antingen i bilen eller under <strong>Inställningar</strong> → <strong>Bilskärm</strong> i appen. Använd bilvyn när bilen står parkerad.</p>
+
 <h2 id="installningar">Inställningar</h2>
 <p>Kugghjulet på Hem öppnar huvudsidan. Kugghjulet i Körjournal, Batteri, Kostnader eller Fordon öppnar den flikens sida, med en tillbaka-knapp till huvudsidan. Rubrikerna följer korten på fliken.</p>
 <ul>
 <li><strong>Bil och aktivering.</strong> Bilar på kontot, lägg till och ta bort bil, logga ut, radera konto, virtuell nyckel, aktivering, när appen ska föreslå väckning, och om kommandon ska frågas innan de skickas.</li>
 <li><strong>Körläge.</strong> Om helskärmen ska öppnas automatiskt.</li>
+<li><strong>Bilskärm.</strong> Parkoppla bilens webbläsare med QR-kod eller engångskod och hantera aktiva bilskärmar.</li>
 <li><strong>Körjournal.</strong> Företag, förare, ärenden, besökta, korta stopp, taggar, svep i listan och registreringsnummer.</li>
 <li><strong>Batteri.</strong> Startperiod och påminnelser för hälsa, förbrukning och fantomförlust.</li>
 <li><strong>Kostnader.</strong> Elpris, hem, bensin och påminnelse om billig laddning.</li>
