@@ -978,3 +978,23 @@ code {
 @media (max-width: 860px) {
   .car-grid { grid-template-columns: 1fr; }
 }
+
+.coming-soon {
+  margin: -8px 0 20px;
+  text-align: left;
+}
+
+.coming-soon span {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  padding: 6px 10px;
+  border-radius: 980px;
+  background: var(--tab);
+  border: 1px solid var(--line);
+}
+
+.policy .coming-soon { margin: 10px 0 12px; }
